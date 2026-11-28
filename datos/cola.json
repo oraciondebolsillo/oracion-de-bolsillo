@@ -2975,9 +2975,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-22",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-11-28T20:11:41Z",
+      "ig_media_id": "18612547222068178",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgTFReJT8r3/"
+    },
     "intentos": 0,
     "gancho": "Llevas meses esperando y ya no sabes ni qué pedir",
     "portada": "Esperar también renueva las fuerzas",
