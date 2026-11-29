@@ -3060,9 +3060,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-22",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-11-29T10:28:57Z",
+      "ig_media_id": "18162052318501992",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgUnYLqRcoL/"
+    },
     "intentos": 0,
     "gancho": "El cuerpo duele, pero lo que más pesa es la incertidumbre",
     "portada": "Oración por la salud que preocupa",
