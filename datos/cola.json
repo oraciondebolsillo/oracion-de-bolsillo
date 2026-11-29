@@ -3034,9 +3034,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-22",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-11-29T01:16:48Z",
+      "ig_media_id": "18181714729432106",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgToMC-oac7/"
+    },
     "intentos": 0,
     "gancho": "Te cuesta arrancar otra vez después de caer",
     "portada": "Volver a empezar es valentía",
