@@ -3082,9 +3082,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-23",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-11-29T20:37:41Z",
+      "ig_media_id": "18472473373189671",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgVtCcIBrZc/"
+    },
     "intentos": 0,
     "gancho": "Ayer pudo ser un desastre, pero hoy amaneció",
     "portada": "Cada mañana empieza de nuevo",
