@@ -3248,9 +3248,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-24",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-01T09:25:33Z",
+      "ig_media_id": "18122769046961956",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgZptK5BBaP/"
+    },
     "intentos": 0,
     "gancho": "Cuando la caja de mudanza todavía está sin abrir",
     "portada": "Empezar de nuevo no es fracasar",
