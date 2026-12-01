@@ -3210,9 +3210,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-24",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-01T06:56:00Z",
+      "ig_media_id": "18127501376319492",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgZYnxaBnE5/"
+    },
     "intentos": 0,
     "gancho": "Nadie aplaude cuando solo logras sentarte a respirar",
     "portada": "Respirar también es valentía",
