@@ -3189,9 +3189,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #paz #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-24",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-01T02:17:36Z",
+      "ig_media_id": "18119547401122388",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgY4vryiKrN/"
+    },
     "intentos": 0,
     "gancho": "Llegas a casa y todavía te falta lo más pesado del día",
     "portada": "Descansa en Jesús hoy",
