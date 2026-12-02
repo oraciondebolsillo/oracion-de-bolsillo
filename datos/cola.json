@@ -3355,9 +3355,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-25",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-02T16:08:04Z",
+      "ig_media_id": "17955076584351605",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dgc8kZTTagb/"
+    },
     "intentos": 0,
     "gancho": "Cerraste una puerta y todavía no sabes cuál sigue",
     "portada": "Empezar de nuevo, con mapa",
