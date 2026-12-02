@@ -3317,9 +3317,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-25",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-02T13:56:33Z",
+      "ig_media_id": "17897680353433785",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgcthWksvGe/"
+    },
     "intentos": 0,
     "gancho": "Despertaste y ya te pesa todo lo que viene",
     "portada": "Cuida solo la próxima hora",
