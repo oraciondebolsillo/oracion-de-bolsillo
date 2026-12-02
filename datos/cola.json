@@ -3296,9 +3296,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-25",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-02T10:57:27Z",
+      "ig_media_id": "18577414090076555",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgcZEEQgD2P/"
+    },
     "intentos": 0,
     "gancho": "Hoy sonreíste en la oficina y lloraste en el baño",
     "portada": "Dios cerca de tu corazón roto",
