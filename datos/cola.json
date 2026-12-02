@@ -3338,9 +3338,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-25",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-02T18:19:33Z",
+      "ig_media_id": "17912482746667197",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgdLnkQIU41/"
+    },
     "intentos": 0,
     "gancho": "Ya no puedes seguir posponiendo esa respuesta",
     "portada": "Oración antes de decidir",
