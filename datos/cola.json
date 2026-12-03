@@ -3458,9 +3458,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-26",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-03T20:34:49Z",
+      "ig_media_id": "18078444158496010",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dgf_44hBaaS/"
+    },
     "intentos": 0,
     "gancho": "Llevas semanas haciendo planes para todo un año, y hoy solo te toca una cosa.",
     "portada": "Solo el paso de hoy",
