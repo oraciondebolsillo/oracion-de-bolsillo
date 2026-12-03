@@ -3406,13 +3406,14 @@
     "estado": "pendiente",
     "creado": "2026-11-26",
     "publicado": null,
-    "intentos": 0,
+    "intentos": 1,
     "gancho": "Cuando miras alrededor y no ves salida",
     "portada": "De dónde viene tu ayuda",
     "texto": "**Alzaré mis ojos a los montes;** ¿De dónde vendrá mi socorro? Mi socorro viene de Jehová, Que hizo los cielos y la tierra.",
     "referencia": "Salmos 121:1-2",
     "id_versiculo": "salmos-121-1-2",
-    "descripcion": "⛰️ Hay días en que miras a todos lados buscando quién te eche una mano, y ya no sabes a qué puerta tocar.\n\n🙏 Hoy levanta la mirada un momento, respira hondo y dile a Dios sin adornos lo que necesitas. Él te escucha.\n\nGuarda este versículo para el día en que necesites levantar la mirada."
+    "descripcion": "⛰️ Hay días en que miras a todos lados buscando quién te eche una mano, y ya no sabes a qué puerta tocar.\n\n🙏 Hoy levanta la mirada un momento, respira hondo y dile a Dios sin adornos lo que necesitas. Él te escucha.\n\nGuarda este versículo para el día en que necesites levantar la mirada.",
+    "ultimo_error": "Instagram tardó demasiado en procesar el archivo"
   },
   {
     "id": 181,
