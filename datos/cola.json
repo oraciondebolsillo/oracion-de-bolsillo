@@ -3420,9 +3420,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-26",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-03T18:13:34Z",
+      "ig_media_id": "18444010648182264",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dgfvu1lsJgW/"
+    },
     "intentos": 0,
     "gancho": "Cuidas a todos y a ti nadie te pregunta cómo estás",
     "portada": "Dios ve lo que haces callado",
