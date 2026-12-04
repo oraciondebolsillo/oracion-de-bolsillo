@@ -3538,9 +3538,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-27",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-04T11:35:48Z",
+      "ig_media_id": "18110740990968992",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DghnACCs_WF/"
+    },
     "intentos": 0,
     "gancho": "Quizá hoy te toca volver a intentarlo",
     "portada": "Volver a empezar con Dios",
