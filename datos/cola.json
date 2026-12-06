@@ -3740,9 +3740,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-29",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-06T22:49:51Z",
+      "ig_media_id": "18063006944563680",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dgn9uHbhxxK/"
+    },
     "intentos": 0,
     "gancho": "Si hoy solo pudiste levantarte, ya hiciste algo grande",
     "portada": "Un centímetro también cuenta",
