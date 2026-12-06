@@ -3676,9 +3676,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-28",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-06T01:42:25Z",
+      "ig_media_id": "17928712239442562",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DglsrqZB4AH/"
+    },
     "intentos": 0,
     "gancho": "Llevas semanas diciendo que estás bien, y no lo estás",
     "portada": "No tienes que ser fuerte siempre",
