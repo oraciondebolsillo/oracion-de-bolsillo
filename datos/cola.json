@@ -3906,9 +3906,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-02",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-08T06:46:36Z",
+      "ig_media_id": "18035482505683757",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgrZFT4K0QZ/"
+    },
     "intentos": 0,
     "gancho": "Miras el teléfono otra vez y no hay respuesta.",
     "portada": "Dios también trabaja en la espera",
