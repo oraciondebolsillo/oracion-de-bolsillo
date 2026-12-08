@@ -3847,9 +3847,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-02",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-08T05:05:02Z",
+      "ig_media_id": "18136787167825721",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgrNdmEqACi/"
+    },
     "intentos": 0,
     "gancho": "Llevas meses cuidando a todos menos a ti.",
     "portada": "También mereces cuidado",
