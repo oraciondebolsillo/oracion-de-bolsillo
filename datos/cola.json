@@ -3927,9 +3927,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #perdon #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-02",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-08T08:17:25Z",
+      "ig_media_id": "18133207600867307",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgrjebGBsVv/"
+    },
     "intentos": 0,
     "gancho": "Hay un rencor que cargas desde hace años.",
     "portada": "Oración para perdonar y ser perdonado",
