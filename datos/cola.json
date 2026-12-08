@@ -3724,9 +3724,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-11-29",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-08T02:08:14Z",
+      "ig_media_id": "18710525224027664",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dgq5QwlOSGr/"
+    },
     "intentos": 0,
     "gancho": "Hay semanas en que solo quieres que alguien te guíe",
     "portada": "Nada me faltará, hoy tampoco",
