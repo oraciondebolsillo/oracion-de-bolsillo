@@ -4018,9 +4018,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-02",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-09T07:45:44Z",
+      "ig_media_id": "17920101690551046",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DguEqAKN3_i/"
+    },
     "intentos": 0,
     "gancho": "Si esta noche el silencio te pesa, esta oración es para ti.",
     "portada": "Cuando la soledad pesa",
