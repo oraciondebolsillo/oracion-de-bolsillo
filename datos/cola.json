@@ -3997,9 +3997,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-02",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-09T04:48:16Z",
+      "ig_media_id": "18254242657312132",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgtwXDfuiec/"
+    },
     "intentos": 0,
     "gancho": "Llevas semanas haciendo cuentas de un futuro que todavía no se ha escrito.",
     "portada": "Una pausa, no un final",
