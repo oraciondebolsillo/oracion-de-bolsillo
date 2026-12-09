@@ -3954,9 +3954,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #paz #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-02",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-09T01:53:29Z",
+      "ig_media_id": "18146538910717084",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgtcV1fNNwU/"
+    },
     "intentos": 0,
     "gancho": "Llevas meses cargando a todos menos a ti.",
     "portada": "Tú también necesitas descanso",
