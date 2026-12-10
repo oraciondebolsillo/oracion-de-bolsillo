@@ -4163,9 +4163,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-04",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-10T16:55:40Z",
+      "ig_media_id": "18172673455484522",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgxoYIFBwNj/"
+    },
     "intentos": 0,
     "gancho": "Si llevas días mirando el teléfono sin noticias",
     "portada": "Oración para esperar en paz",
