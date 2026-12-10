@@ -4125,9 +4125,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-04",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-10T11:20:25Z",
+      "ig_media_id": "18184041214427985",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgxCDLNBdMU/"
+    },
     "intentos": 0,
     "gancho": "Cuando extrañar a alguien se siente demasiado grande",
     "portada": "Oración en el duelo",
