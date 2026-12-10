@@ -3895,9 +3895,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #paz #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-02",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-10T03:12:21Z",
+      "ig_media_id": "17930615802434426",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgwKKFPOm-H/"
+    },
     "intentos": 0,
     "gancho": "Son las tres de la mañana y tu mente no se apaga.",
     "portada": "Suelta lo que te quita el sueño",
