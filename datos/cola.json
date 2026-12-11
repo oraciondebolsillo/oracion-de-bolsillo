@@ -4152,9 +4152,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-04",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-11T08:06:32Z",
+      "ig_media_id": "18380094580246308",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DgzQpjRBRU-/"
+    },
     "intentos": 0,
     "gancho": "Cuando llegas a casa y solo te queda un poco de aliento",
     "portada": "Un paso pequeño también cuenta",
