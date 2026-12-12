@@ -4260,9 +4260,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-05",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-12T05:56:42Z",
+      "ig_media_id": "18109714352552287",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg1mjRzSNFC/"
+    },
     "intentos": 0,
     "gancho": "Hoy no tienes que fingir que estás bien",
     "portada": "Dios está cerca de ti",
