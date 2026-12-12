@@ -4345,9 +4345,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #paz #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-05",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-12T16:58:00Z",
+      "ig_media_id": "18322491391303435",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg2yO5BTmjI/"
+    },
     "intentos": 0,
     "gancho": "Si el celular ya está apagado pero tu mente no",
     "portada": "Oración para dormir en paz",
