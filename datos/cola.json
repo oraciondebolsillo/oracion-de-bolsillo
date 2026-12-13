@@ -4452,9 +4452,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-06",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-13T16:03:54Z",
+      "ig_media_id": "18126959482939300",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg5Q327tiEb/"
+    },
     "intentos": 0,
     "gancho": "Hoy tu jornada empieza antes de que salga el sol",
     "portada": "Oración antes de salir a trabajar",
