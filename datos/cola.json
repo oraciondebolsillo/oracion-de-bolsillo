@@ -4409,9 +4409,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #familia #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-06",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-13T10:02:45Z",
+      "ig_media_id": "18090065084320967",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg4nhYUo4YP/"
+    },
     "intentos": 0,
     "gancho": "Hay un mensaje que no te atreves a mandar a tu familia",
     "portada": "Oración por los que más amas",
