@@ -4367,9 +4367,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-06",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-13T04:33:54Z",
+      "ig_media_id": "18103977458553018",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg4B3uQhaue/"
+    },
     "intentos": 0,
     "gancho": "Si ayer saliste con el ánimo por el suelo, escucha esto",
     "portada": "Cada mañana empieza de nuevo",
