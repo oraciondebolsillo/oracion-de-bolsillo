@@ -4498,13 +4498,14 @@
     "estado": "pendiente",
     "creado": "2026-12-07",
     "publicado": null,
-    "intentos": 0,
+    "intentos": 1,
     "gancho": "Cuando empiezas de nuevo y sientes que perdiste todo el tiempo",
     "portada": "Empezar de nuevo no es perder",
     "narracion": "Quizá empacas cajas en una casa que ya no es la tuya, o abres un cuaderno en blanco después de un fracaso. Sientes que regresas al principio. Pero no es cierto: llevas contigo lo vivido, los golpes que te enseñaron y las manos que te sostuvieron. Recomenzar es caminar de nuevo, esta vez con más sabiduría y la compañía de Dios.",
     "texto": "**Recomenzar no es volver a cero:** es empezar con lo que ya aprendiste.",
     "referencia": "",
-    "descripcion": "📦 Cada comienzo trae miedo, pero también trae experiencia. Lo vivido no se pierde, te acompaña.\n\n🌱 Empieza pequeño hoy: una llamada, un orden, una decisión. Dios camina contigo desde ese primer paso.\n\nComparte esta reflexión con alguien que hoy está empezando de nuevo."
+    "descripcion": "📦 Cada comienzo trae miedo, pero también trae experiencia. Lo vivido no se pierde, te acompaña.\n\n🌱 Empieza pequeño hoy: una llamada, un orden, una decisión. Dios camina contigo desde ese primer paso.\n\nComparte esta reflexión con alguien que hoy está empezando de nuevo.",
+    "ultimo_error": "Instagram no pudo procesar el archivo: ERROR"
   },
   {
     "id": 232,
