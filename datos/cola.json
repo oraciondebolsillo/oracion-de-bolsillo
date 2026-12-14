@@ -4474,9 +4474,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-07",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-14T03:51:11Z",
+      "ig_media_id": "17922539217522158",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg6hzviBY1I/"
+    },
     "intentos": 0,
     "gancho": "Hay noches en que miras el techo y no sabes a quién pedir ayuda",
     "portada": "De dónde vendrá mi socorro",
