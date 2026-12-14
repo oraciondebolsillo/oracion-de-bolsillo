@@ -4554,9 +4554,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-07",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-14T17:30:51Z",
+      "ig_media_id": "18130225123893805",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg7_lPqBE1o/"
+    },
     "intentos": 0,
     "gancho": "Si hoy sientes que ya no puedes más y quieres rendirte",
     "portada": "Oración para el cansancio",
