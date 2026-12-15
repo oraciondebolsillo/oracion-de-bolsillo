@@ -4602,9 +4602,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-08",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-15T14:59:46Z",
+      "ig_media_id": "18611449801068409",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg-TF6fBCJ1/"
+    },
     "intentos": 0,
     "gancho": "Llevas meses cuidando a todos y casi nadie te pregunta cómo estás",
     "portada": "Tú también necesitas cuidado",
