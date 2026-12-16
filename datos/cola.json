@@ -4790,9 +4790,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-11",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-16T21:09:07Z",
+      "ig_media_id": "18586605997075737",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhBiJVTzKsb/"
+    },
     "intentos": 0,
     "gancho": "Cuando todo se mueve y no encuentras dónde apoyarte",
     "portada": "Un refugio cuando todo tiembla",
