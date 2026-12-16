@@ -4683,9 +4683,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-09",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-16T06:00:26Z",
+      "ig_media_id": "18148503070526156",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/Dg_6Knpigxg/"
+    },
     "intentos": 0,
     "gancho": "Hay noches en que el miedo habla más fuerte que tú.",
     "portada": "No temas, Él está contigo",
