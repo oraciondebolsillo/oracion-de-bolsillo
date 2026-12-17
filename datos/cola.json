@@ -4875,9 +4875,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-11",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-17T08:30:44Z",
+      "ig_media_id": "18194835241408802",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhCwKIPM-3O/"
+    },
     "intentos": 0,
     "gancho": "Esperar cansa más que cualquier trabajo",
     "portada": "Cuando la respuesta no llega",
