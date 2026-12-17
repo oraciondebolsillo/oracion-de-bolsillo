@@ -4816,9 +4816,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-11",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-17T01:26:30Z",
+      "ig_media_id": "18136592494789125",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhB_mwVJC75/"
+    },
     "intentos": 0,
     "gancho": "Empezar otra vez no es fracasar",
     "portada": "Empezar de nuevo sí vale",
