@@ -4859,9 +4859,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-11",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-17T20:36:31Z",
+      "ig_media_id": "17895994110456706",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhEDNnYuL8C/"
+    },
     "intentos": 0,
     "gancho": "Llevas meses sosteniendo a todos en tu casa y nadie te pregunta cómo estás.",
     "portada": "No tienes que cargar solo",
