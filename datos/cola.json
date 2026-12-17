@@ -4923,9 +4923,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-12",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-17T23:39:14Z",
+      "ig_media_id": "17917763895595158",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhEYIFMN5Bq/"
+    },
     "intentos": 0,
     "gancho": "Quieres entender todo el camino antes de dar el primer paso.",
     "portada": "Solo el siguiente escalón",
