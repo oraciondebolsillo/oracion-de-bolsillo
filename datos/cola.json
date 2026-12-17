@@ -4897,9 +4897,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-12",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-17T17:58:44Z",
+      "ig_media_id": "18132914833650526",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhDxJo3CMYW/"
+    },
     "intentos": 0,
     "gancho": "Hay semanas en que despiertas ya cansado y aun así sigues.",
     "portada": "Fuerzas nuevas para seguir",
