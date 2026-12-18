@@ -4944,9 +4944,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-12",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-18T02:27:13Z",
+      "ig_media_id": "18124727125946818",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhErWZgvKyK/"
+    },
     "intentos": 0,
     "gancho": "Cuando sientes que perdiste tiempo y no sabes cómo volver a empezar.",
     "portada": "Empezar de nuevo contigo",
