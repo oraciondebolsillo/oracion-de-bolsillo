@@ -4966,9 +4966,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-12",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-18T20:34:12Z",
+      "ig_media_id": "18099046880274818",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhGnvgXqbeR/"
+    },
     "intentos": 0,
     "gancho": "Te cuesta empezar porque sientes que lo anterior salió mal.",
     "portada": "Seguir escribiendo con ternura",
