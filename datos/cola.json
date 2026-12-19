@@ -5153,9 +5153,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-15",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-19T23:02:01Z",
+      "ig_media_id": "18139264753706211",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhJddRNNHgq/"
+    },
     "intentos": 0,
     "gancho": "Cuidas a todos y a ti quién te cuida",
     "portada": "Cuidar también cansa",
