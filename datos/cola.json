@@ -5073,9 +5073,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #paz #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-15",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-19T17:10:43Z",
+      "ig_media_id": "18151543819605822",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhI1RXoiYOo/"
+    },
     "intentos": 0,
     "gancho": "Llegaste a casa y todavía no puedes sentarte",
     "portada": "Ven, tú que estás cansado",
