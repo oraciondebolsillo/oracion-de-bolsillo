@@ -5244,9 +5244,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-15",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-20T23:33:42Z",
+      "ig_media_id": "18123115150969480",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhMF4GIKHZB/"
+    },
     "intentos": 0,
     "gancho": "Cuidas a todos, pero ¿quién te cuida a ti?",
     "portada": "Cargas que nadie ve",
