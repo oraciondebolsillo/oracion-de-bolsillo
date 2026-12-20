@@ -5212,9 +5212,14 @@
     "turno": "noche",
     "tipo": "oracion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-15",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-20T08:15:27Z",
+      "ig_media_id": "18105867812417495",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhKcynyJSjH/"
+    },
     "intentos": 0,
     "gancho": "Si el dinero no alcanza, esta oración es para ti",
     "portada": "Oración por el pan de hoy",
