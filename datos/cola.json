@@ -5137,9 +5137,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-15",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-20T17:23:12Z",
+      "ig_media_id": "18227514649343515",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhLbg6iMoSo/"
+    },
     "intentos": 0,
     "gancho": "Mañana tienes algo que te da miedo enfrentar",
     "portada": "No vas solo a donde vas",
