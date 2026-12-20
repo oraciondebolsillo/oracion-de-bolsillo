@@ -5201,9 +5201,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-15",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-20T20:08:00Z",
+      "ig_media_id": "18228685819343764",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhLuVakhVkN/"
+    },
     "intentos": 0,
     "gancho": "Miras el teléfono cada cinco minutos, ¿verdad?",
     "portada": "La espera también es oración",
