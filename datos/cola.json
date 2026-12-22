@@ -5384,9 +5384,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-16",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-22T02:09:26Z",
+      "ig_media_id": "18080174309481816",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhO8iKHzFp1/"
+    },
     "intentos": 0,
     "gancho": "Estás esperando y nada parece moverse",
     "portada": "El silencio también prepara",
