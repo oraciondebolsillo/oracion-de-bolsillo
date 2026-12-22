@@ -5437,9 +5437,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #paz #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-16",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-22T21:30:51Z",
+      "ig_media_id": "17920120023508236",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhRBaIzh5FE/"
+    },
     "intentos": 0,
     "gancho": "Hoy te cuesta salir de la cama, y aun así lo hiciste",
     "portada": "Levantarte también es avanzar",
