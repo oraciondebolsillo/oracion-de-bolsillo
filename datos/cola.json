@@ -5523,9 +5523,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-17",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-23T19:04:38Z",
+      "ig_media_id": "18132866110849846",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhTVeEXBFMK/"
+    },
     "intentos": 0,
     "gancho": "Hoy tienes un miedo que no le cuentas a nadie.",
     "portada": "No tienes que poder solo",
