@@ -5651,9 +5651,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-18",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-24T21:20:25Z",
+      "ig_media_id": "18124655257832627",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhWJze8Si1h/"
+    },
     "intentos": 0,
     "gancho": "Dejaste un proyecto a medias y crees que ya es tarde",
     "portada": "Un comienzo pequeño cuenta",
