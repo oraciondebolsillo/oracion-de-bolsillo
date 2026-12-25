@@ -5689,9 +5689,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-18",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-25T00:15:03Z",
+      "ig_media_id": "18217636372369292",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhWd1nXBL-R/"
+    },
     "intentos": 0,
     "gancho": "Si eres quien sostiene a todos en casa, esto es para ti",
     "portada": "Tú también necesitas descanso",
