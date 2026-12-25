@@ -5758,9 +5758,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #paz #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-19",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-25T21:21:13Z",
+      "ig_media_id": "18501374662129370",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhYuumSseSD/"
+    },
     "intentos": 0,
     "gancho": "Cuidas a todos y a ti nadie te cuida",
     "portada": "Descansar también es confiar",
