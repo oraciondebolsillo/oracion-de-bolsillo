@@ -5796,9 +5796,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-19",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-26T00:00:54Z",
+      "ig_media_id": "18172155841494718",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhZA9fvgir0/"
+    },
     "intentos": 0,
     "gancho": "Hoy levantarte ya fue un acto de valentía",
     "portada": "Levantarte ya fue valentía",
