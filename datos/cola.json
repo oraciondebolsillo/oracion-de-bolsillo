@@ -6058,9 +6058,14 @@
     "turno": "manana",
     "tipo": "versiculo",
     "hashtags": "#dios #jesus #amen #paz #fyp",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-22",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-28T22:34:30Z",
+      "ig_media_id": "18001405479084175",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhgldlAy4rl/"
+    },
     "intentos": 0,
     "gancho": "Llegas a casa y sigues cargando con todo",
     "portada": "Jesús te ofrece descanso",
