@@ -6117,9 +6117,14 @@
     "turno": "tarde",
     "tipo": "reflexion",
     "hashtags": "#dios #jesus #amen #fe #oracion",
-    "estado": "pendiente",
+    "estado": "publicado",
     "creado": "2026-12-22",
-    "publicado": null,
+    "publicado": {
+      "fecha": "2026-12-29T02:58:55Z",
+      "ig_media_id": "17955988602361900",
+      "formato": "narrado_720p",
+      "enlace": "https://www.instagram.com/reel/DhhDuVHBtQT/"
+    },
     "intentos": 0,
     "gancho": "Empezar otra vez no es empezar desde cero",
     "portada": "Empezar de nuevo, sabiendo más",
